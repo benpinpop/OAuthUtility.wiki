@@ -1,6 +1,6 @@
-# Basic Installation and Usage:
+# Basic Installation and Usage
 
-To install OAuthUtility, retrieve the latest [release from the GitHub page.](https://github.com/benpinpop/OAuthUtility/releases), then choose your preferred type. 
+To install OAuthUtility, retrieve the latest [release from the GitHub page.](https://github.com/benpinpop/OAuthUtility/releases), then choose your preferred file type. (.luau or .rbxm) 
 
 ## RBXM Model 
 
