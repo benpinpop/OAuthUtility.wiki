@@ -43,8 +43,6 @@ local oauthUtil = OAuthUtil.new(headerInformation)
 The Auth object has several setter functions in case you need to change things like your token, tokenSecret, requestUrl, and requestType. 
 The methods are listed as follows: ``OAuthUtil:setRequestUrl(requestUrl: string)``, ``OAuthUtil:setRequestType(requestType: string)``, ``OAuthUtil:setTokenSecret(tokenSecret: string)``, ``OAuthUtil:setToken(token: string)`` Other information such as your consumerSecret, consumerKey and signatureMethod cannot be changed. If you need to change this information, you should create a new Auth object. 
 
-Sure, here is the documentation for the `OAuthUtil:generateHeader` method formatted for GitHub Wiki:
-
 ## Auth:generateHeader()
 
 To retrieve your header, call `Auth:generateHeader().`
