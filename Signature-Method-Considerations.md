@@ -1,6 +1,6 @@
 # Available Signature Methods
 
-The following signature methods are available by the module, using the Sha2 module that is credited on the main GitHub page:
+The following signature methods are offered by OAuthUtility: 
 
 - PLAINTEXT
 - HMAC-SHA1
